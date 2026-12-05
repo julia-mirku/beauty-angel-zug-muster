@@ -621,6 +621,40 @@ mark{background:#E3E8DA}
 @media (max-width:1020px){.visit{grid-template-columns:minmax(0,1fr)}}
 .xc p{overflow-wrap:anywhere}
 @media (max-width:760px){.vfacts{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.vfacts .vrow{padding:12px;gap:8px;flex-direction:column}.vfacts .vrow span{font-size:13px}}
+/* v8 (05.12 Abend): keine Nummern, schmaler Footer, Hintergrund mit Struktur */
+.zb .zn{width:12px;height:12px;font-size:0;border-width:1.5px;margin:0 15px}
+.zb.on .zn{transform:scale(1.25)}
+.pr ol.psteps{list-style:none;margin-left:0}
+.pr ol.psteps li{position:relative;padding-left:16px}
+.pr ol.psteps li::before{content:"";position:absolute;left:4px;top:.62em;width:5px;height:5px;border-radius:50%;background:var(--gold)}
+@media (max-width:760px){.zb .zn{margin:0 6px 0 4px;width:10px;height:10px}}
+/* Footer schmal */
+.ft{padding:22px 0 20px;font-size:13px}
+.ft-in{flex-direction:row;flex-wrap:wrap;justify-content:center;align-items:center;column-gap:20px;row-gap:4px}
+.ft-in>p{margin:0}
+.brand-f{margin:0}
+.brand-f .logo{width:150px}
+.ft-l{gap:4px 16px}
+.ft-zo,.ft-s{font-size:12px}
+.ft .legal{flex-basis:auto}
+.ft .legal[open]{flex-basis:100%}
+@media (max-width:760px){
+  .ft{padding:18px 0 16px}
+  .ft-in{column-gap:12px;row-gap:2px}
+  .brand-f{flex-basis:100%;display:flex;justify-content:center;margin-bottom:4px}
+  .brand-f .logo{width:140px}
+  .ft-l{flex-direction:row;flex-wrap:wrap;justify-content:center;gap:0 14px}
+  .ft-l a{min-height:40px}
+}
+/* Hintergrund: feine Struktur + weiche Wolken in der eigenen Palette statt einfarbig */
+body,html body.dk{background-color:var(--bg);background-image:
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .34 0 0 0 0 .28 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),
+  radial-gradient(1100px 700px at -5% 6%,rgba(226,232,219,.95),transparent 70%),
+  radial-gradient(900px 800px at 105% 24%,rgba(232,236,226,.9),transparent 70%),
+  radial-gradient(1000px 800px at -5% 47%,rgba(228,233,222,.85),transparent 70%),
+  radial-gradient(900px 800px at 105% 68%,rgba(232,236,226,.9),transparent 70%),
+  radial-gradient(1000px 700px at -5% 92%,rgba(228,233,222,.85),transparent 70%)}
+.sec#geraete,.sec#team{background:linear-gradient(180deg,transparent 0%,rgba(228,233,222,.8) 28%,rgba(228,233,222,.8) 72%,transparent 100%)}
 
 /* hallmark · beauty-angel subpages · direction: evening salon, olive velvet + brass · 05.12.2026 */
 body.dk{
