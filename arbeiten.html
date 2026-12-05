@@ -695,6 +695,27 @@ body,html body.dk{background-image:
 .vbtn{justify-content:center}
 .igcard-g{grid-template-columns:repeat(5,1fr)}
 @media (max-width:760px){.igcard-g{grid-template-columns:repeat(4,1fr)}.igcard-g img:nth-child(n+9){display:none}}
+/* ===== v10: Premium-Kopf wie Icon Nails – eine Szene über die ganze Breite ===== */
+.hero::before{display:none}
+.hero{grid-template-columns:minmax(0,1fr);min-height:min(820px,calc(100vh - 70px));padding:70px 0 60px;align-items:center}
+.hero-t{max-width:620px;position:relative;z-index:1}
+.hero-scene{position:absolute;z-index:-1;top:0;bottom:0;left:50%;width:100vw;transform:translateX(-50%);margin:0;overflow:hidden}
+.hero-scene img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 50%;animation:hsz 18s ease-out both}
+@keyframes hsz{from{transform:scale(1.06)}to{transform:scale(1)}}
+.hero-scene::after{content:"";position:absolute;inset:0;background:
+  linear-gradient(90deg,rgba(244,243,238,.97) 0%,rgba(244,243,238,.93) 30%,rgba(244,243,238,.6) 46%,rgba(244,243,238,0) 62%),
+  linear-gradient(180deg,rgba(244,243,238,0) 78%,var(--bg) 100%)}
+.hero .kick{display:flex;align-items:center;gap:16px;letter-spacing:.32em;font-weight:500;font-size:12.5px}
+.hero .kick::before{content:"";width:56px;height:1px;background:linear-gradient(90deg,#C9AE7E,#A88A5A)}
+@media (max-width:1020px){
+  .hero{min-height:0;padding:0 0 40px}
+  .hero-scene{position:relative;left:auto;transform:none;width:auto;margin:0 calc(50% - 50vw) 28px;height:min(62vw,420px)}
+  .hero-scene img{object-position:60% 50%}
+  .hero-scene::after{background:linear-gradient(180deg,rgba(244,243,238,0) 60%,var(--bg) 100%)}
+  .hero-t{max-width:none}
+}
+@media (max-width:1020px){.hero-scene{order:-1}}
+@media (max-width:1020px){.hero-scene{margin-bottom:4px}.hero-t{padding-top:0}}
 
 /* hallmark · beauty-angel subpages · direction: evening salon, olive velvet + brass · 05.12.2026 */
 body.dk{
