@@ -655,6 +655,46 @@ body,html body.dk{background-color:var(--bg);background-image:
   radial-gradient(900px 800px at 105% 68%,rgba(232,236,226,.9),transparent 70%),
   radial-gradient(1000px 700px at -5% 92%,rgba(228,233,222,.85),transparent 70%)}
 .sec#geraete,.sec#team{background:linear-gradient(180deg,transparent 0%,rgba(228,233,222,.8) 28%,rgba(228,233,222,.8) 72%,transparent 100%)}
+/* ===== v9 (Julia 05.12 Abend) ===== */
+/* Logo: ihr echtes Logo eins zu eins (Form aus Logo-new2.png), in unserer Farbe */
+.logo{display:block;aspect-ratio:1400/244;height:auto;background:currentColor;
+  -webkit-mask:url(img/logo_mask.png) center/contain no-repeat;mask:url(img/logo_mask.png) center/contain no-repeat}
+/* Hintergrund oben: nur Sofas und Teppich, keine Wandbuchstaben */
+.hero::before{background:url(img/hero_bg.jpg) center top/cover no-repeat}
+/* echter Stoff (Leinen-/Baumwollgewebe wie bei Dober) statt Rauschen, von ganz oben */
+body,html body.dk{background-image:
+  url(img/linen.webp),
+  radial-gradient(1100px 700px at -5% 6%,rgba(226,232,219,.95),transparent 70%),
+  radial-gradient(900px 800px at 105% 24%,rgba(240,226,222,.85),transparent 70%),
+  radial-gradient(1000px 800px at -5% 47%,rgba(228,233,222,.85),transparent 70%),
+  radial-gradient(900px 800px at 105% 68%,rgba(240,226,222,.85),transparent 70%),
+  radial-gradient(1000px 700px at -5% 92%,rgba(228,233,222,.85),transparent 70%);
+  background-size:640px 640px,auto,auto,auto,auto,auto;background-repeat:repeat,no-repeat,no-repeat,no-repeat,no-repeat,no-repeat}
+/* zweite Farbe: Altrosa (Blumen in der Lounge) */
+:root{--rose:#B88A85;--rose-d:#8E625D;--rose-l:#F3E8E5}
+.kick,.now-k{color:var(--rose-d)}
+.xn{color:var(--rose-d)}
+.st:not(text){color:var(--rose)}
+.g-rib{background:linear-gradient(90deg,#C29C97,#A97E79)}
+.pr ol.psteps li::before{background:var(--rose)}
+.sec#team{background:linear-gradient(180deg,transparent 0%,rgba(243,232,229,.85) 28%,rgba(243,232,229,.85) 72%,transparent 100%)}
+.now{background:linear-gradient(120deg,var(--rose-l),#EEEFE8)}
+/* Instagram: Text links, Karte breit mit mehr Fotos */
+.now{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.35fr);align-items:center}
+.igcard{width:auto}
+.igcard-g{grid-template-columns:repeat(4,1fr)}
+@media (max-width:1020px){.now{grid-template-columns:minmax(0,1fr)}.igcard{width:100%;max-width:none}}
+/* Dr. Davis: Kopf nicht abschneiden, nur Ausschnitt nach unten */
+.l2-img img{object-position:50% 4%}
+/* Karte: Ränder immer bedeckt, keine dunklen Streifen */
+.map-link{overflow:hidden;border-radius:inherit}
+.mapsvg{transform:scale(1.04)}
+@media (hover:hover){.map-link:hover .mapsvg{transform:scale(1.07)}}
+.map-link:active .mapsvg{transform:scale(1.06)}
+/* Buttons beim Besuch: zentriert, E-Mail nicht allein links */
+.vbtn{justify-content:center}
+.igcard-g{grid-template-columns:repeat(5,1fr)}
+@media (max-width:760px){.igcard-g{grid-template-columns:repeat(4,1fr)}.igcard-g img:nth-child(n+9){display:none}}
 
 /* hallmark · beauty-angel subpages · direction: evening salon, olive velvet + brass · 05.12.2026 */
 body.dk{
@@ -816,7 +856,8 @@ body.dk main,body.dk .ft{position:relative;z-index:1}
   .wf-c b{font-size:21px}
   .wf-c i{font-size:12.5px}
   .lb-f{max-width:calc(100% - 32px)}
-  .lb-n{top:auto;bottom:20px;margin-top:0}
+  .lb-n{top:50%;bottom:auto;margin-top:-21px;width:42px;height:42px;background:rgba(244,243,238,.82)}
+  .lb-prev{left:8px}.lb-next{right:8px}
   .lb-f img{max-height:calc(100vh - 200px)}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
@@ -900,13 +941,16 @@ body.dk::before{display:none}
 /* v7: Logo-Farbe auf Unterseiten, Filter blendet aus statt abdunkeln */
 .dk .brand .logo{color:#7E776C}
 .pm.off{display:none!important}
+/* v9 */
+body.dk::before{display:none}
+.l3-img img{object-position:50% 4%}
 </style>
 </head>
 <body class="dk dk-team">
 <div class="draft"><span class="l-de">Website-Entwurf von Julia &amp; Robin Mirku</span><span class="l-en">Website draft by Julia &amp; Robin Mirku</span><span class="l-ru">Проект сайта от Julia &amp; Robin Mirku</span></div>
 <header class="hd" id="top">
   <div class="wrap hd-in">
-    <a class="brand" href="index.html" data-p aria-label="Beauty Angel"><svg class="logo" viewBox="0 0 252 66" role="img" aria-label="Beauty Angel – Embassy of Beauty"><g fill="currentColor" font-family="Jost, Onest, sans-serif"><text x="0" y="31" font-size="31" font-weight="400" textLength="104" lengthAdjust="spacing">BEAUT</text><text x="145" y="31" font-size="31" font-weight="400" textLength="107" lengthAdjust="spacing">ANGEL</text><text x="0.5" y="58" font-size="13" font-weight="400" textLength="104" lengthAdjust="spacing">EMBASSY</text><text x="129" y="58" font-size="13" font-weight="400" textLength="123" lengthAdjust="spacing">OF BEAUTY</text></g><g stroke="currentColor" stroke-width="2.6" stroke-linecap="butt" fill="none"><path d="M109 5.2 L126.6 25.6"/><path d="M137.2 5.2 L113.4 64"/></g></svg></a>
+    <a class="brand" href="index.html" data-p aria-label="Beauty Angel"><span class="logo" role="img" aria-label="Beauty Angel – Embassy of Beauty"></span></a>
     <nav class="nav" id="nav"><a href="index.html#zonen" data-p><span class="l-de">Kopf bis Fuss</span><span class="l-en">Head to toe</span><span class="l-ru">С головы до ног</span></a><a href="index.html#geraete" data-p><span class="l-de">Geräte</span><span class="l-en">Devices</span><span class="l-ru">Аппараты</span></a><a href="index.html#preise" data-p><span class="l-de">Preise</span><span class="l-en">Prices</span><span class="l-ru">Цены</span></a><a href="team.html" data-p aria-current="page"><span class="l-de">Team</span><span class="l-en">Team</span><span class="l-ru">Команда</span></a><a href="arbeiten.html" data-p><span class="l-de">Arbeiten</span><span class="l-en">Our work</span><span class="l-ru">Работы</span></a><a href="index.html#besuch" data-p><span class="l-de">Kontakt</span><span class="l-en">Contact</span><span class="l-ru">Контакты</span></a><div class="lang lang-m" role="group" aria-label="Sprache" data-aria="Sprache|Language|Язык"><button data-set="de">DE</button><button data-set="en">EN</button><button data-set="ru">RU</button></div></nav>
     <div class="hd-r">
       <a class="ig" href="https://www.instagram.com/beautyangelzug/" target="_blank" rel="noopener" aria-label="Instagram @beautyangelzug"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1.1" class="f"/></svg></a>
@@ -969,7 +1013,7 @@ body.dk::before{display:none}
 </main>
 <footer class="ft">
   <div class="wrap ft-in">
-    <div class="brand brand-f"><svg class="logo" viewBox="0 0 252 66" role="img" aria-label="Beauty Angel – Embassy of Beauty"><g fill="currentColor" font-family="Jost, Onest, sans-serif"><text x="0" y="31" font-size="31" font-weight="400" textLength="104" lengthAdjust="spacing">BEAUT</text><text x="145" y="31" font-size="31" font-weight="400" textLength="107" lengthAdjust="spacing">ANGEL</text><text x="0.5" y="58" font-size="13" font-weight="400" textLength="104" lengthAdjust="spacing">EMBASSY</text><text x="129" y="58" font-size="13" font-weight="400" textLength="123" lengthAdjust="spacing">OF BEAUTY</text></g><g stroke="currentColor" stroke-width="2.6" stroke-linecap="butt" fill="none"><path d="M109 5.2 L126.6 25.6"/><path d="M137.2 5.2 L113.4 64"/></g></svg></div>
+    <div class="brand brand-f"><span class="logo" role="img" aria-label="Beauty Angel – Embassy of Beauty"></span></div>
     <p>Beauty Angel GmbH, Gotthardstrasse 28, 6300 Zug</p>
     <p class="ft-l"><a href="tel:+41417664455">041 766 44 55</a> <span class="sep"></span> <a href="mailto:welcome@beautyangel.ch">welcome@beautyangel.ch</a> <span class="sep"></span> <a href="https://www.instagram.com/beautyangelzug/" target="_blank" rel="noopener">Instagram @beautyangelzug</a></p>
     <p class="ft-zo"><span class="l-de">Zertifiziertes ZO-Zentrum</span><span class="l-en">Certified ZO centre</span><span class="l-ru">Сертифицированный центр ZO</span> <span class="sep"></span> <a href="index.html#impressum" data-p><span class="l-de">Impressum &amp; Datenschutz</span><span class="l-en">Legal notice &amp; privacy</span><span class="l-ru">Выходные данные и конфиденциальность</span></a></p>

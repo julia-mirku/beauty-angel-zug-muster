@@ -655,6 +655,46 @@ body,html body.dk{background-color:var(--bg);background-image:
   radial-gradient(900px 800px at 105% 68%,rgba(232,236,226,.9),transparent 70%),
   radial-gradient(1000px 700px at -5% 92%,rgba(228,233,222,.85),transparent 70%)}
 .sec#geraete,.sec#team{background:linear-gradient(180deg,transparent 0%,rgba(228,233,222,.8) 28%,rgba(228,233,222,.8) 72%,transparent 100%)}
+/* ===== v9 (Julia 05.12 Abend) ===== */
+/* Logo: ihr echtes Logo eins zu eins (Form aus Logo-new2.png), in unserer Farbe */
+.logo{display:block;aspect-ratio:1400/244;height:auto;background:currentColor;
+  -webkit-mask:url(img/logo_mask.png) center/contain no-repeat;mask:url(img/logo_mask.png) center/contain no-repeat}
+/* Hintergrund oben: nur Sofas und Teppich, keine Wandbuchstaben */
+.hero::before{background:url(img/hero_bg.jpg) center top/cover no-repeat}
+/* echter Stoff (Leinen-/Baumwollgewebe wie bei Dober) statt Rauschen, von ganz oben */
+body,html body.dk{background-image:
+  url(img/linen.webp),
+  radial-gradient(1100px 700px at -5% 6%,rgba(226,232,219,.95),transparent 70%),
+  radial-gradient(900px 800px at 105% 24%,rgba(240,226,222,.85),transparent 70%),
+  radial-gradient(1000px 800px at -5% 47%,rgba(228,233,222,.85),transparent 70%),
+  radial-gradient(900px 800px at 105% 68%,rgba(240,226,222,.85),transparent 70%),
+  radial-gradient(1000px 700px at -5% 92%,rgba(228,233,222,.85),transparent 70%);
+  background-size:640px 640px,auto,auto,auto,auto,auto;background-repeat:repeat,no-repeat,no-repeat,no-repeat,no-repeat,no-repeat}
+/* zweite Farbe: Altrosa (Blumen in der Lounge) */
+:root{--rose:#B88A85;--rose-d:#8E625D;--rose-l:#F3E8E5}
+.kick,.now-k{color:var(--rose-d)}
+.xn{color:var(--rose-d)}
+.st:not(text){color:var(--rose)}
+.g-rib{background:linear-gradient(90deg,#C29C97,#A97E79)}
+.pr ol.psteps li::before{background:var(--rose)}
+.sec#team{background:linear-gradient(180deg,transparent 0%,rgba(243,232,229,.85) 28%,rgba(243,232,229,.85) 72%,transparent 100%)}
+.now{background:linear-gradient(120deg,var(--rose-l),#EEEFE8)}
+/* Instagram: Text links, Karte breit mit mehr Fotos */
+.now{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.35fr);align-items:center}
+.igcard{width:auto}
+.igcard-g{grid-template-columns:repeat(4,1fr)}
+@media (max-width:1020px){.now{grid-template-columns:minmax(0,1fr)}.igcard{width:100%;max-width:none}}
+/* Dr. Davis: Kopf nicht abschneiden, nur Ausschnitt nach unten */
+.l2-img img{object-position:50% 4%}
+/* Karte: Ränder immer bedeckt, keine dunklen Streifen */
+.map-link{overflow:hidden;border-radius:inherit}
+.mapsvg{transform:scale(1.04)}
+@media (hover:hover){.map-link:hover .mapsvg{transform:scale(1.07)}}
+.map-link:active .mapsvg{transform:scale(1.06)}
+/* Buttons beim Besuch: zentriert, E-Mail nicht allein links */
+.vbtn{justify-content:center}
+.igcard-g{grid-template-columns:repeat(5,1fr)}
+@media (max-width:760px){.igcard-g{grid-template-columns:repeat(4,1fr)}.igcard-g img:nth-child(n+9){display:none}}
 </style>
 </head>
 <body>
@@ -662,7 +702,7 @@ body,html body.dk{background-color:var(--bg);background-image:
 
 <header class="hd" id="top">
   <div class="wrap hd-in">
-    <a class="brand" href="#top" aria-label="Beauty Angel"><svg class="logo" viewBox="0 0 252 66" role="img" aria-label="Beauty Angel – Embassy of Beauty"><g fill="currentColor" font-family="Jost, Onest, sans-serif"><text x="0" y="31" font-size="31" font-weight="400" textLength="104" lengthAdjust="spacing">BEAUT</text><text x="145" y="31" font-size="31" font-weight="400" textLength="107" lengthAdjust="spacing">ANGEL</text><text x="0.5" y="58" font-size="13" font-weight="400" textLength="104" lengthAdjust="spacing">EMBASSY</text><text x="129" y="58" font-size="13" font-weight="400" textLength="123" lengthAdjust="spacing">OF BEAUTY</text></g><g stroke="currentColor" stroke-width="2.6" stroke-linecap="butt" fill="none"><path d="M109 5.2 L126.6 25.6"/><path d="M137.2 5.2 L113.4 64"/></g></svg></a>
+    <a class="brand" href="#top" aria-label="Beauty Angel"><span class="logo" role="img" aria-label="Beauty Angel – Embassy of Beauty"></span></a>
     <nav class="nav" id="nav">
       <a href="#zonen"><span class="l-de">Kopf bis Fuss</span><span class="l-en">Head to toe</span><span class="l-ru">С головы до ног</span></a>
       <a href="#geraete"><span class="l-de">Geräte</span><span class="l-en">Devices</span><span class="l-ru">Аппараты</span></a>
@@ -820,7 +860,7 @@ body,html body.dk{background-color:var(--bg);background-image:
         <p><span class="l-de">Zum ersten Mal zur Massage bei uns?<br>Dann bekommt Ihre Freundin eine Massage geschenkt.</span><span class="l-en">First massage with us?<br>Your friend gets a massage free.</span><span class="l-ru">Впервые у нас на массаже?<br>Тогда ваша подруга получит массаж в подарок.</span><small><span class="l-de">Details und Bedingungen im Beitrag auf Instagram.</span><span class="l-en">Details and conditions in the Instagram post.</span><span class="l-ru">Подробности и условия — в посте в Instagram.</span></small></p></div>
       <a class="igcard" href="https://www.instagram.com/beautyangelzug/" target="_blank" rel="noopener" aria-label="Beauty Angel auf Instagram öffnen" data-aria="Beauty Angel auf Instagram öffnen|Open Beauty Angel on Instagram|Открыть Beauty Angel в Instagram">
         <span class="igcard-h"><img class="igcard-av" src="img/hero.jpg" alt=""><span class="igcard-n"><b>beautyangelzug</b><small>Beauty Angel · Zug</small></span><svg class="igc-ico" viewBox="0 0 24 24" aria-hidden="true"><defs><radialGradient id="igcg" cx="30%" cy="107%" r="150%"><stop offset="0" stop-color="#fdf497"/><stop offset=".05" stop-color="#fdf497"/><stop offset=".45" stop-color="#fd5949"/><stop offset=".6" stop-color="#d6249f"/><stop offset=".9" stop-color="#285AEB"/></radialGradient></defs><rect width="24" height="24" rx="6.5" fill="url(#igcg)"/><rect x="5" y="5" width="14" height="14" rx="4.2" fill="none" stroke="#fff" stroke-width="1.7"/><circle cx="12" cy="12" r="3.3" fill="none" stroke="#fff" stroke-width="1.7"/><circle cx="16.3" cy="7.7" r="1" fill="#fff"/></svg></span>
-        <span class="igcard-g"><img src="img/w_15.jpg" alt="" loading="lazy"><img src="img/w_18.jpg" alt="" loading="lazy"><img src="img/w_22.jpg" alt="" loading="lazy"></span>
+        <span class="igcard-g"><img src="img/w_15.jpg" alt="" loading="lazy"><img src="img/w_18.jpg" alt="" loading="lazy"><img src="img/w_22.jpg" alt="" loading="lazy"><img src="img/w_14.jpg" alt="" loading="lazy"><img src="img/w_07.jpg" alt="" loading="lazy"><img src="img/w_08.jpg" alt="" loading="lazy"><img src="img/w_16.jpg" alt="" loading="lazy"><img src="img/w_21.jpg" alt="" loading="lazy"><img src="img/w_12.jpg" alt="" loading="lazy"><img src="img/w_23.jpg" alt="" loading="lazy"></span>
         <span class="igcard-b"><span class="l-de">Auf Instagram folgen</span><span class="l-en">Follow on Instagram</span><span class="l-ru">Подписаться в Instagram</span></span>
       </a>
     </div>
@@ -833,7 +873,7 @@ body,html body.dk{background-color:var(--bg);background-image:
       <div class="xc"><b class="xn"><span class="l-de">Firmen</span><span class="l-en">Business</span><span class="l-ru">для компаний</span></b><h3><span class="l-de">Zusammenarbeit</span><span class="l-en">Working together</span><span class="l-ru">Сотрудничество</span></h3><p><span class="l-de">Für Firmen: Sponsoring, unsere Räume für Beauty-Anlässe und Styling für Mitarbeitende, Gäste und Kundschaft. Schreiben Sie an welcome@beautyangel.ch.</span><span class="l-en">For companies: sponsorship, our rooms for beauty events, and styling for your staff, guests and clients. Write to welcome@beautyangel.ch.</span><span class="l-ru">Для компаний: спонсорство, наши помещения для бьюти-мероприятий, подготовка сотрудников, гостей и клиентов к событиям. Пишите на welcome@beautyangel.ch.</span></p></div>
     </div>
     <div class="gift">
-      <div class="gift-card"><span class="g-rib" aria-hidden="true"></span><span class="g-logo"><svg class="logo" viewBox="0 0 252 66" role="img" aria-label="Beauty Angel – Embassy of Beauty"><g fill="currentColor" font-family="Jost, Onest, sans-serif"><text x="0" y="31" font-size="31" font-weight="400" textLength="104" lengthAdjust="spacing">BEAUT</text><text x="145" y="31" font-size="31" font-weight="400" textLength="107" lengthAdjust="spacing">ANGEL</text><text x="0.5" y="58" font-size="13" font-weight="400" textLength="104" lengthAdjust="spacing">EMBASSY</text><text x="129" y="58" font-size="13" font-weight="400" textLength="123" lengthAdjust="spacing">OF BEAUTY</text></g><g stroke="currentColor" stroke-width="2.6" stroke-linecap="butt" fill="none"><path d="M109 5.2 L126.6 25.6"/><path d="M137.2 5.2 L113.4 64"/></g></svg></span><span class="g-line" aria-hidden="true"></span><span class="g2"><span class="l-de">Geschenkgutschein</span><span class="l-en">Gift voucher</span><span class="l-ru">Подарочный сертификат</span></span><span class="g3"><span class="l-de">Schönheit von Kopf bis Fuss</span><span class="l-en">Beauty from head to toe</span><span class="l-ru">Красота с головы до ног</span></span></div>
+      <div class="gift-card"><span class="g-rib" aria-hidden="true"></span><span class="g-logo"><span class="logo" role="img" aria-label="Beauty Angel – Embassy of Beauty"></span></span><span class="g-line" aria-hidden="true"></span><span class="g2"><span class="l-de">Geschenkgutschein</span><span class="l-en">Gift voucher</span><span class="l-ru">Подарочный сертификат</span></span><span class="g3"><span class="l-de">Schönheit von Kopf bis Fuss</span><span class="l-en">Beauty from head to toe</span><span class="l-ru">Красота с головы до ног</span></span></div>
       <div class="gift-t"><h3><span class="l-de">Schönheit verschenken</span><span class="l-en">Give the gift of beauty</span><span class="l-ru">Подарите красоту</span></h3>
         <p><span class="l-de">Erhältlich direkt im Institut oder online – wir verpacken ihn liebevoll.</span><span class="l-en">Available at the salon or online, beautifully gift-wrapped.</span><span class="l-ru">Можно купить в салоне или заказать онлайн — мы красиво его упакуем.</span></p>
         <a class="btn" href="https://beautyangel.ch/einen-geschenkgutschein-bestellen/" target="_blank" rel="noopener"><span class="l-de">Gutschein bestellen</span><span class="l-en">Order a voucher</span><span class="l-ru">Заказать сертификат</span></a></div>
@@ -928,7 +968,7 @@ body,html body.dk{background-color:var(--bg);background-image:
 
 <footer class="ft">
   <div class="wrap ft-in">
-    <div class="brand brand-f"><svg class="logo" viewBox="0 0 252 66" role="img" aria-label="Beauty Angel – Embassy of Beauty"><g fill="currentColor" font-family="Jost, Onest, sans-serif"><text x="0" y="31" font-size="31" font-weight="400" textLength="104" lengthAdjust="spacing">BEAUT</text><text x="145" y="31" font-size="31" font-weight="400" textLength="107" lengthAdjust="spacing">ANGEL</text><text x="0.5" y="58" font-size="13" font-weight="400" textLength="104" lengthAdjust="spacing">EMBASSY</text><text x="129" y="58" font-size="13" font-weight="400" textLength="123" lengthAdjust="spacing">OF BEAUTY</text></g><g stroke="currentColor" stroke-width="2.6" stroke-linecap="butt" fill="none"><path d="M109 5.2 L126.6 25.6"/><path d="M137.2 5.2 L113.4 64"/></g></svg></div>
+    <div class="brand brand-f"><span class="logo" role="img" aria-label="Beauty Angel – Embassy of Beauty"></span></div>
     <p>Beauty Angel GmbH · Gotthardstrasse 28 · 6300 Zug · <span class="l-de">Geschäftsleitung</span><span class="l-en">Managing director</span><span class="l-ru">Руководитель</span>: Elena Triner</p>
     <p class="ft-l"><a href="tel:+41417664455">041 766 44 55</a><a href="mailto:welcome@beautyangel.ch">welcome@beautyangel.ch</a><a href="https://www.instagram.com/beautyangelzug/" target="_blank" rel="noopener">Instagram @beautyangelzug</a></p>
     <p class="ft-zo"><span class="l-de">Zertifiziertes ZO-Zentrum</span><span class="l-en">Certified ZO centre</span><span class="l-ru">Сертифицированный центр ZO</span></p>
