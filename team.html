@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="de" data-l="de">
+<html lang="de" data-l="de" data-title="Team · Beauty Angel Zug|Team · Beauty Angel Zug|Команда · Beauty Angel Zug">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Team · Beauty Angel Zug</title>
-<meta name="description" content="Das Team von Beauty Angel, Gotthardstrasse 28, Zug.">
+<meta name="description" content="Das Team von Beauty Angel in Zug." data-desc="Das Team von Beauty Angel in Zug.|The team at Beauty Angel in Zug.|Команда Beauty Angel в Цуге.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;0,700;1,500&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
 <style>:root{
@@ -402,6 +402,76 @@ html[data-l="de"] .mapsvg .l-en,html[data-l="de"] .mapsvg .l-ru,html[data-l="en"
 .wk-more{display:flex;justify-content:center;flex-wrap:wrap;gap:12px}
 @media (max-width:1020px){.wks-pv{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media (max-width:760px){.wks-pv{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* v4 (05.12): Panel-Korrekturen */
+.trust{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:-6px 0 22px;font-size:14px;color:var(--mut)}
+.trust a{display:inline-flex;align-items:center;gap:6px;color:var(--sage-dd);font-weight:500}
+.trust svg{width:16px;height:16px;fill:var(--gold);stroke:none}
+.trust span::before{content:"·";margin-right:14px;color:var(--gold)}
+.also span{color:inherit;font-weight:inherit;margin:0}
+.also>span:first-child{color:var(--gold-d);font-weight:600;margin-right:6px}
+.dv-b h3{min-height:2.3em;display:flex;align-items:flex-end}
+.dv-img{overflow:hidden}
+.dv-img img{width:100%;height:100%;max-height:none;object-fit:contain}
+.brands{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:26px}
+.br{background:var(--card);border-radius:18px;padding:20px 24px;box-shadow:var(--sh)}
+.br b{font-family:var(--serif);font-size:23px;font-weight:600;color:var(--sage-dd)}
+.br p{font-size:14.5px;color:var(--mut);margin-top:4px;text-wrap:pretty}
+.mc b span{font-size:inherit;color:inherit}
+.pr .pd{grid-column:1;justify-self:start;font-size:13px;color:var(--sage-d);font-weight:500;padding:4px 0;display:inline-flex;align-items:center;gap:6px}
+.pr .pd::after{content:"";width:7px;height:7px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .2s}
+.pr .pd[aria-expanded="true"]::after{transform:rotate(-135deg) translateY(-1px)}
+.pr ol.psteps{grid-column:1;margin:2px 0 4px 18px;font-size:13px;color:var(--mut);line-height:1.5}
+.pr ol.psteps[hidden]{display:none}
+.now p small{display:block;font-family:var(--sans);font-size:13px;color:var(--mut);margin-top:6px}
+.mc figcaption{min-height:96px;justify-content:flex-end}
+.rv-more{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:20px}
+.rc figcaption small{display:block;font-size:12px;opacity:.8;margin-top:2px;font-style:italic}
+.tm-cta,.tm-all{height:100%}
+.tm-all .btn{max-width:calc(100% - 8px);white-space:normal;text-align:center}
+.ft-l{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 18px}
+.ft-zo{font-size:13px}
+.legal{max-width:640px;font-size:13px;text-align:left}
+.legal summary{cursor:pointer;text-align:center;list-style:none;padding:10px 0;text-decoration:underline;text-underline-offset:3px}
+.legal summary::-webkit-details-marker{display:none}
+.legal-in{display:grid;gap:12px;padding:8px 0 4px;line-height:1.55}
+.lang-m{display:none}
+.mbar{display:none}
+@media (min-width:1021px){.facts{grid-template-columns:1fr 1fr 1.3fr}}
+@media (max-width:1180px){.brands{grid-template-columns:1fr}}
+@media (max-width:760px){
+  .hd-r>.lang{display:none}
+  .menu-open .nav .lang-m{display:flex;align-self:flex-start;margin-top:14px}
+  .lang-m button{min-width:52px;min-height:44px;font-size:14px}
+  .ig,.burger{width:44px;height:44px}
+  .burger span{left:13px;right:13px}
+  .burger span:first-child{top:18px}.burger span:last-child{top:24px}
+  .menu-open .burger span{top:21px!important}
+  .hero-img{min-height:230px;max-height:240px}
+  .dev{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .dv-img{height:150px;padding:10px}
+  .dv-b{padding:12px 12px 14px}
+  .dv-b h3{font-size:19px}
+  .dv-b p{font-size:13px}
+  .dv-p{flex-direction:column;align-items:flex-start;gap:2px;font-size:12.5px}
+  .ex{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .xc{padding:16px 14px 18px}
+  .xc h3{font-size:20px}
+  .xc p{font-size:13px}
+  .rvs:not(.all) .rv .rc:nth-child(n+4){display:none}
+  .rvs.all .rv .rc{display:flex}
+  .rvs.all+.rv-more #rvMore{display:none}
+  .ptabs{flex-wrap:nowrap;overflow-x:auto;margin-left:-16px;margin-right:-16px;padding:0 16px 6px;scrollbar-width:none}
+  .ptabs::-webkit-scrollbar{display:none}
+  .tm-l{gap:3px}.tm-l b{font-size:10.5px;padding:2px 5px}
+  .ft-l{flex-direction:column;gap:0}
+  .ft-l a{display:flex;align-items:center;justify-content:center;min-height:44px}
+  .ft-l .sep{display:none!important}
+  .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;gap:8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));background:rgba(251,250,246,.96);backdrop-filter:blur(8px);box-shadow:0 -10px 24px -18px rgba(47,53,44,.5)}
+  .mbar .btn{flex:1;justify-content:center;min-height:46px}
+  body{padding-bottom:70px}
+}
+@media (min-width:761px){#rvMore{display:none}}
+.who b>span{font:inherit;color:inherit;letter-spacing:inherit;text-transform:inherit;opacity:1}
 
 /* hallmark · beauty-angel subpages · direction: evening salon, olive velvet + brass · 05.12.2026 */
 body.dk{
@@ -579,6 +649,26 @@ body.dk main,body.dk .ft{position:relative;z-index:1}
 }
 @keyframes inview{from{opacity:0;translate:0 28px}to{opacity:1;translate:0 0}}
 @keyframes settle{from{scale:1.14}to{scale:1}}
+/* v4 (05.12): Panel-Korrekturen */
+.ph-sec,.band,.dk .ft{border-top:0}
+.ph-sec{padding-top:72px}
+.ph-lead{color:#D3D6CB}
+.pm-cta{align-self:stretch;aspect-ratio:auto;min-height:100%}
+.pm-cta-in .btn{margin-top:auto}
+.bts{display:flex;align-items:center;gap:14px;margin-top:44px;color:var(--iv-m);font-size:15px}
+.bts img{width:56px;height:56px;border-radius:50%;object-fit:cover;object-position:50% 25%}
+.bts b{color:var(--iv);font-weight:500}
+.dk .mbar{background:rgba(30,37,29,.96)}
+.dk .mbar .btn{background:var(--br);color:#1E251D;border-color:var(--br)}
+.dk .mbar .btn-o{background:transparent;color:var(--iv);border-color:var(--iv-q)}
+.dk .ft-zo a{text-decoration:underline;text-underline-offset:3px}
+@media (max-width:1020px){
+  .dk .lchips{flex-wrap:nowrap;overflow-x:auto;margin-left:-16px;margin-right:-16px;padding:0 16px 6px;scrollbar-width:none}
+  .dk .lchips::-webkit-scrollbar{display:none}
+  .dk .lc{flex:none}
+}
+@media (max-width:760px){.dk .menu-open .nav .lang-m,.menu-open .nav .lang-m{display:flex}}
+.l3-t .who>b>span{font:inherit;color:inherit;letter-spacing:inherit;text-transform:inherit}
 </style>
 </head>
 <body class="dk dk-team">
@@ -586,58 +676,58 @@ body.dk main,body.dk .ft{position:relative;z-index:1}
 <header class="hd" id="top">
   <div class="wrap hd-in">
     <a class="brand" href="index.html" data-p aria-label="Beauty Angel"><span class="b1">BEAUTY<i>y</i>ANGEL</span><span class="b2">EMBASSY OF BEAUTY</span></a>
-    <nav class="nav" id="nav"><a href="index.html#zonen" data-p><span class="l-de">Kopf bis Fuss</span><span class="l-en">Head to toe</span><span class="l-ru">С головы до ног</span></a><a href="index.html#preise" data-p><span class="l-de">Preise</span><span class="l-en">Prices</span><span class="l-ru">Цены</span></a><a href="team.html" data-p aria-current="page"><span class="l-de">Team</span><span class="l-en">Team</span><span class="l-ru">Команда</span></a><a href="arbeiten.html" data-p><span class="l-de">Arbeiten</span><span class="l-en">Our work</span><span class="l-ru">Работы</span></a><a href="index.html#besuch" data-p><span class="l-de">Kontakt</span><span class="l-en">Contact</span><span class="l-ru">Контакты</span></a></nav>
+    <nav class="nav" id="nav"><a href="index.html#zonen" data-p><span class="l-de">Kopf bis Fuss</span><span class="l-en">Head to toe</span><span class="l-ru">С головы до ног</span></a><a href="index.html#geraete" data-p><span class="l-de">Geräte</span><span class="l-en">Devices</span><span class="l-ru">Аппараты</span></a><a href="index.html#preise" data-p><span class="l-de">Preise</span><span class="l-en">Prices</span><span class="l-ru">Цены</span></a><a href="team.html" data-p aria-current="page"><span class="l-de">Team</span><span class="l-en">Team</span><span class="l-ru">Команда</span></a><a href="arbeiten.html" data-p><span class="l-de">Arbeiten</span><span class="l-en">Our work</span><span class="l-ru">Работы</span></a><a href="index.html#besuch" data-p><span class="l-de">Kontakt</span><span class="l-en">Contact</span><span class="l-ru">Контакты</span></a><div class="lang lang-m" role="group" aria-label="Sprache" data-aria="Sprache|Language|Язык"><button data-set="de">DE</button><button data-set="en">EN</button><button data-set="ru">RU</button></div></nav>
     <div class="hd-r">
       <a class="ig" href="https://www.instagram.com/beautyangelzug/" target="_blank" rel="noopener" aria-label="Instagram @beautyangelzug"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1.1" class="f"/></svg></a>
-      <div class="lang" role="group" aria-label="Sprache"><button data-set="de">DE</button><button data-set="en">EN</button><button data-set="ru">RU</button></div>
+      <div class="lang" role="group" aria-label="Sprache" data-aria="Sprache|Language|Язык"><button data-set="de">DE</button><button data-set="en">EN</button><button data-set="ru">RU</button></div>
       <a class="btn btn-s hd-book" href="https://beauty-angel-gmbh.online.klara.ch/?lang=de" target="_blank" rel="noopener"><span class="l-de">Termin</span><span class="l-en">Book</span><span class="l-ru">Запись</span></a>
-      <button class="burger" id="burger" aria-label="Menü"><span></span><span></span></button>
+      <button class="burger" id="burger" aria-label="Menü" data-aria="Menü|Menu|Меню"><span></span><span></span></button>
     </div>
   </div>
 </header>
 <main>
 <section class="ph-hero wrap">
-  <h1><span class="l-de">Unser Team.<em>Von der Rezeption bis zum Laser.</em></span><span class="l-en">Our team.<em>From reception to laser.</em></span><span class="l-ru">Наша команда.<em>От ресепшн до лазера.</em></span></h1>
-  <p class="ph-lead"><span class="l-de">Coiffeure, Kosmetikerinnen, Nageldesignerinnen, Masseurinnen und ein Arzt arbeiten bei uns unter einem Dach. Zusammen sprechen wir sieben Sprachen.</span><span class="l-en">Hair stylists, cosmeticians, nail artists, massage therapists and a doctor work together under one roof. Between us we speak seven languages.</span><span class="l-ru">У нас под одной крышей работают парикмахеры, косметологи, мастера маникюра, массажисты и врач. Вместе мы говорим на семи языках.</span></p>
+  <h1><span class="l-de">Unser Team.<em>Von der Rezeption bis zum Laser.</em></span><span class="l-en">Our team.<em>From reception to laser.</em></span><span class="l-ru">Наша команда.<em>От стойки администратора до лазера.</em></span></h1>
+  <p class="ph-lead"><span class="l-de">Coiffeure, Kosmetikerinnen, Nageldesignerinnen, Masseurinnen und ein Arzt arbeiten bei uns unter einem Dach. Zusammen sprechen wir sieben Sprachen.</span><span class="l-en">Hairstylists, beauty therapists, nail technicians, massage therapists and a doctor work together under one roof. Between us we speak seven languages.</span><span class="l-ru">У нас под одной крышей работают парикмахеры, косметологи, мастера маникюра, массажисты и врач. Вместе мы говорим на семи языках.</span></p>
 </section>
 
 <section class="lead3 wrap">
-  <figure class="l3-img"><img src="img/elena_davis.jpg" alt="Elena Triner und Dr. med. Clarence P. Davis"></figure>
+  <figure class="l3-img"><img src="img/elena_davis.jpg" alt="Elena Triner und Dr. med. Clarence P. Davis" data-alt="Elena Triner und Dr. med. Clarence P. Davis|Elena Triner and Dr. med. Clarence P. Davis|Елена Тринер и доктор Кларенс П. Дэвис"></figure>
   <div class="l3-t">
-    <blockquote><span class="l-de">«Tauchen Sie ein in eine Oase der Harmonie und des Wohlbefindens. Ich freue mich auf Sie!»</span><span class="l-en">“Step into an oasis of harmony and well-being. I look forward to welcoming you!”</span><span class="l-ru">«Окунитесь в оазис гармонии и хорошего самочувствия. Я жду вас!»</span></blockquote>
-    <div class="who"><b>Elena Triner</b><span><span class="l-de">Gründerin und Geschäftsleitung, Sachkundenachweis V‑NISSG</span><span class="l-en">Founder and managing director, V‑NISSG certified</span><span class="l-ru">Основательница и руководитель, сертификат V‑NISSG</span></span><div class="plates"><b>DE</b><b>EN</b><b>RU</b></div></div>
-    <div class="who"><b>Dr. med. Clarence P. Davis</b><span><span class="l-de">Ärztliche Leitung seit 2020: ästhetische Medizin und Lasertherapie</span><span class="l-en">Medical lead since 2020: aesthetic medicine and laser therapy</span><span class="l-ru">Медицинский руководитель с 2020 года: эстетическая медицина и лазер</span></span><div class="plates"><b>DE</b><b>EN</b><b>PT</b></div></div>
-    <p class="hist"><span class="l-de">2007 an der Baarerstrasse mit Maniküre, Pediküre und Epilation gestartet, zwei Jahre später kamen Coiffeur, Make-up und Kosmetik dazu. Heute: alles von Kopf bis Fuss an der Gotthardstrasse 28.</span><span class="l-en">Started in 2007 on Baarerstrasse with manicure, pedicure and hair removal; two years later came hair, make-up and cosmetology. Today: everything from head to toe at Gotthardstrasse 28.</span><span class="l-ru">Начали в 2007 году на Baarerstrasse с маникюра, педикюра и эпиляции, через два года добавились парикмахерская, макияж и косметология. Сегодня всё с головы до ног на Gotthardstrasse 28.</span></p>
+    <blockquote><span class="l-de">«Tauchen Sie ein in eine Oase der Harmonie und des Wohlbefindens. Ich freue mich auf Sie!»</span><span class="l-en">“Step into an oasis of harmony and well-being. I look forward to welcoming you!”</span><span class="l-ru">«Окунитесь в атмосферу гармонии и спокойствия. Жду вас!»</span></blockquote>
+    <div class="who"><b><span class="l-de">Elena Triner</span><span class="l-en">Elena Triner</span><span class="l-ru">Елена Тринер</span></b><span><span class="l-de">Gründerin und Geschäftsführerin, zertifiziert für Laser &amp; HIFU (V‑NISSG)</span><span class="l-en">Founder and managing director, certified for laser &amp; HIFU (V‑NISSG)</span><span class="l-ru">Основательница и руководитель, сертификат на лазер и HIFU (V‑NISSG)</span></span><div class="plates"><b>DE</b><b>EN</b><b>RU</b></div></div>
+    <div class="who"><b><span class="l-de">Dr. med. Clarence P. Davis</span><span class="l-en">Dr. med. Clarence P. Davis</span><span class="l-ru">Доктор Кларенс П. Дэвис</span></b><span><span class="l-de">Ärztlicher Leiter seit 2020: ästhetische Medizin und Lasertherapie · Berufsausübungsbewilligung Kanton Zug</span><span class="l-en">Medical director since 2020: aesthetic medicine and laser therapy · licensed to practise by the Canton of Zug</span><span class="l-ru">Медицинский руководитель с 2020 года: эстетическая медицина и лазер · разрешение на практику от кантона Цуг</span></span><div class="plates"><b>DE</b><b>EN</b><b>PT</b></div></div>
+    <p class="hist"><span class="l-de">2007 sind wir an der Baarerstrasse mit Maniküre, Pediküre und Epilation gestartet; zwei Jahre später kamen Coiffeur, Make-up und Kosmetik dazu. Heute bieten wir alles von Kopf bis Fuss an einem Ort.</span><span class="l-en">It all began in 2007 on Baarerstrasse with manicures, pedicures and hair removal. Two years later, hairdressing, make-up and facials followed. Today: everything from head to toe in one place.</span><span class="l-ru">Начали в 2007 году на Baarerstrasse с маникюра, педикюра и эпиляции, через два года добавились парикмахерская, макияж и косметология. Сегодня — всё с головы до ног в одном месте.</span></p>
   </div>
 </section>
 
 <section class="ph-sec wrap" id="team">
   <div class="ph-sh">
     <h2><span class="l-de">Wer spricht Ihre Sprache?</span><span class="l-en">Who speaks your language?</span><span class="l-ru">Кто говорит на вашем языке?</span></h2>
-    <p><span class="l-de">Wählen Sie eine Sprache, und wir zeigen, wer sie spricht.</span><span class="l-en">Pick a language and we will show who speaks it.</span><span class="l-ru">Выберите язык, и мы покажем, кто на нём говорит.</span></p>
+    <p><span class="l-de">Wählen Sie eine Sprache – wir zeigen Ihnen, wer sie spricht.</span><span class="l-en">Choose a language to see who speaks it.</span><span class="l-ru">Выберите язык, и мы покажем, кто на нём говорит.</span></p>
   </div>
-  <div class="lchips" role="group"><button class="lc on" data-f="all" aria-pressed="true"><span class="l-de">Alle</span><span class="l-en">All</span><span class="l-ru">Все</span></button><button class="lc" data-f="de" aria-pressed="false"><span class="l-de">Deutsch</span><span class="l-en">German</span><span class="l-ru">немецкий</span></button><button class="lc" data-f="en" aria-pressed="false"><span class="l-de">Englisch</span><span class="l-en">English</span><span class="l-ru">английский</span></button><button class="lc" data-f="ru" aria-pressed="false"><span class="l-de">Russisch</span><span class="l-en">Russian</span><span class="l-ru">русский</span></button><button class="lc" data-f="uk" aria-pressed="false"><span class="l-de">Ukrainisch</span><span class="l-en">Ukrainian</span><span class="l-ru">украинский</span></button><button class="lc" data-f="it" aria-pressed="false"><span class="l-de">Italienisch</span><span class="l-en">Italian</span><span class="l-ru">итальянский</span></button><button class="lc" data-f="pt" aria-pressed="false"><span class="l-de">Portugiesisch</span><span class="l-en">Portuguese</span><span class="l-ru">португальский</span></button><button class="lc" data-f="es" aria-pressed="false"><span class="l-de">Spanisch</span><span class="l-en">Spanish</span><span class="l-ru">испанский</span></button></div>
-  <div class="pgrid"><article class="pm" data-l="de en ru"><div class="pm-img"><img src="img/t_05.jpg" alt="Maria" loading="lazy"></div>
-<h3>Maria</h3><p><span class="l-de">Teamleitung Rezeption</span><span class="l-en">Reception team lead</span><span class="l-ru">Руководитель ресепшн</span></p><div class="plates"><b>DE</b><b>EN</b><b>RU</b></div></article><article class="pm" data-l="de en ru uk"><div class="pm-img"><img src="img/t_16.jpg" alt="Marianna" loading="lazy"></div>
-<h3>Marianna</h3><p><span class="l-de">Kosmetik</span><span class="l-en">Cosmetology</span><span class="l-ru">Косметология</span></p><div class="plates"><b>DE</b><b>EN</b><b>RU</b><b>UA</b></div></article><article class="pm" data-l="de ru"><div class="pm-img"><img src="img/t_08.jpg" alt="Natalia" loading="lazy"></div>
-<h3>Natalia</h3><p><span class="l-de">Hair Design</span><span class="l-en">Hair design</span><span class="l-ru">Парикмахер-стилист</span></p><div class="plates"><b>DE</b><b>RU</b></div></article><article class="pm" data-l="de ru uk"><div class="pm-img"><img src="img/t_13.jpg" alt="Alla" loading="lazy"></div>
-<h3>Alla</h3><p><span class="l-de">Hair Design</span><span class="l-en">Hair design</span><span class="l-ru">Парикмахер-стилист</span></p><div class="plates"><b>DE</b><b>RU</b><b>UA</b></div></article><article class="pm" data-l="de en it"><div class="pm-img"><img src="img/t_14.jpg" alt="Joe" loading="lazy"></div>
-<h3>Joe</h3><p><span class="l-de">Hair Design</span><span class="l-en">Hair design</span><span class="l-ru">Парикмахер-стилист</span></p><div class="plates"><b>DE</b><b>EN</b><b>IT</b></div></article><article class="pm" data-l="ru uk"><div class="pm-img"><img src="img/t_10.jpg" alt="Svetlana" loading="lazy"></div>
-<h3>Svetlana</h3><p><span class="l-de">Massage</span><span class="l-en">Massage</span><span class="l-ru">Массаж</span></p><div class="plates"><b>RU</b><b>UA</b></div></article><article class="pm" data-l="de en ru pt es"><div class="pm-img"><img src="img/t_07.jpg" alt="Oxana" loading="lazy"></div>
-<h3>Oxana</h3><p><span class="l-de">Maniküre, Pediküre, Haarentfernung</span><span class="l-en">Manicure, pedicure, hair removal</span><span class="l-ru">Маникюр, педикюр, эпиляция</span></p><div class="plates"><b>DE</b><b>EN</b><b>RU</b><b>PT</b><b>ES</b></div></article><article class="pm" data-l="it en ru uk"><div class="pm-img"><img src="img/t_11.jpg" alt="Victoria" loading="lazy"></div>
-<h3>Victoria</h3><p><span class="l-de">Maniküre, Pediküre, Nageldesign</span><span class="l-en">Manicure, pedicure, nail design</span><span class="l-ru">Маникюр, педикюр, дизайн</span></p><div class="plates"><b>IT</b><b>EN</b><b>RU</b><b>UA</b></div></article><article class="pm" data-l="en ru uk"><div class="pm-img"><img src="img/t_12.jpg" alt="Xenia" loading="lazy"></div>
-<h3>Xenia</h3><p><span class="l-de">Maniküre, Pediküre, Nageldesign</span><span class="l-en">Manicure, pedicure, nail design</span><span class="l-ru">Маникюр, педикюр, дизайн</span></p><div class="plates"><b>EN</b><b>RU</b><b>UA</b></div></article><article class="pm" data-l="de ru uk"><div class="pm-img"><img src="img/t_04.jpg" alt="Julia" loading="lazy"></div>
-<h3>Julia</h3><p><span class="l-de">Maniküre, Pediküre, Nageldesign</span><span class="l-en">Manicure, pedicure, nail design</span><span class="l-ru">Маникюр, педикюр, дизайн</span></p><div class="plates"><b>DE</b><b>RU</b><b>UA</b></div></article><article class="pm" data-l="ru uk"><div class="pm-img"><img src="img/t_00.jpg" alt="Anastasia" loading="lazy"></div>
-<h3>Anastasia</h3><p><span class="l-de">Maniküre, Pediküre, Nageldesign</span><span class="l-en">Manicure, pedicure, nail design</span><span class="l-ru">Маникюр, педикюр, дизайн</span></p><div class="plates"><b>RU</b><b>UA</b></div></article><article class="pm" data-l="de en ru uk"><div class="pm-img"><img src="img/t_06.jpg" alt="Mariia" loading="lazy"></div>
-<h3>Mariia</h3><p><span class="l-de">Rezeption</span><span class="l-en">Reception</span><span class="l-ru">Ресепшн</span></p><div class="plates"><b>DE</b><b>EN</b><b>RU</b><b>UA</b></div></article><article class="pm" data-l="de en ru uk"><div class="pm-img"><img src="img/t_09.jpg" alt="Rita" loading="lazy"></div>
-<h3>Rita</h3><p><span class="l-de">Rezeption</span><span class="l-en">Reception</span><span class="l-ru">Ресепшн</span></p><div class="plates"><b>DE</b><b>EN</b><b>RU</b><b>UA</b></div></article><article class="pm" data-l="de en ru"><div class="pm-img"><img src="img/t_15.jpg" alt="Tatiana" loading="lazy"></div>
-<h3>Tatiana</h3><p><span class="l-de">Rezeption</span><span class="l-en">Reception</span><span class="l-ru">Ресепшн</span></p><div class="plates"><b>DE</b><b>EN</b><b>RU</b></div></article><article class="pm" data-l="en ru uk"><div class="pm-img"><img src="img/t_01.jpg" alt="Diana" loading="lazy"></div>
-<h3>Diana</h3><p><span class="l-de">Social Media</span><span class="l-en">Social media</span><span class="l-ru">Соцсети</span></p><div class="plates"><b>EN</b><b>RU</b><b>UA</b></div></article><a class="pm pm-cta" href="https://beauty-angel-gmbh.online.klara.ch/?lang=de" target="_blank" rel="noopener"><div class="pm-cta-in"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><h3><span class="l-de">Ihre Wunsch-Spezialistin</span><span class="l-en">Your preferred specialist</span><span class="l-ru">Ваш мастер</span></h3><p><span class="l-de">wählen Sie direkt bei der Online-Buchung</span><span class="l-en">can be chosen in the online booking</span><span class="l-ru">выбирается прямо при онлайн-записи</span></p><span class="btn btn-br btn-s"><span class="l-de">Online-Termin</span><span class="l-en">Book online</span><span class="l-ru">Записаться</span></span></div></a></div>
+  <div class="lchips" role="group" aria-label="Sprachen" data-aria="Sprachen|Languages|Языки"><button class="lc on" data-f="all" aria-pressed="true"><span class="l-de">Alle</span><span class="l-en">All</span><span class="l-ru">Все</span></button><button class="lc" data-f="de" aria-pressed="false"><span class="l-de">Deutsch</span><span class="l-en">German</span><span class="l-ru">немецкий</span></button><button class="lc" data-f="en" aria-pressed="false"><span class="l-de">Englisch</span><span class="l-en">English</span><span class="l-ru">английский</span></button><button class="lc" data-f="ru" aria-pressed="false"><span class="l-de">Russisch</span><span class="l-en">Russian</span><span class="l-ru">русский</span></button><button class="lc" data-f="uk" aria-pressed="false"><span class="l-de">Ukrainisch</span><span class="l-en">Ukrainian</span><span class="l-ru">украинский</span></button><button class="lc" data-f="it" aria-pressed="false"><span class="l-de">Italienisch</span><span class="l-en">Italian</span><span class="l-ru">итальянский</span></button><button class="lc" data-f="pt" aria-pressed="false"><span class="l-de">Portugiesisch</span><span class="l-en">Portuguese</span><span class="l-ru">португальский</span></button><button class="lc" data-f="es" aria-pressed="false"><span class="l-de">Spanisch</span><span class="l-en">Spanish</span><span class="l-ru">испанский</span></button></div>
+  <div class="pgrid"><article class="pm" data-l="de en ru"><div class="pm-img"><img src="img/t_05.jpg" alt="Maria" data-alt="Maria|Maria|Мария" loading="lazy"></div>
+<h3><span class="l-de">Maria</span><span class="l-en">Maria</span><span class="l-ru">Мария</span></h3><p><span class="l-de">Teamleitung Rezeption</span><span class="l-en">Head of reception</span><span class="l-ru">Старший администратор</span></p><div class="plates"><b>DE</b><b>EN</b><b>RU</b></div></article><article class="pm" data-l="de en ru uk"><div class="pm-img"><img src="img/t_16.jpg" alt="Marianna" data-alt="Marianna|Marianna|Марианна" loading="lazy"></div>
+<h3><span class="l-de">Marianna</span><span class="l-en">Marianna</span><span class="l-ru">Марианна</span></h3><p><span class="l-de">Kosmetik</span><span class="l-en">Beauty therapist</span><span class="l-ru">Косметолог</span></p><div class="plates"><b>DE</b><b>EN</b><b>RU</b><b>UA</b></div></article><article class="pm" data-l="de ru"><div class="pm-img"><img src="img/t_08.jpg" alt="Natalia" data-alt="Natalia|Natalia|Наталья" loading="lazy"></div>
+<h3><span class="l-de">Natalia</span><span class="l-en">Natalia</span><span class="l-ru">Наталья</span></h3><p><span class="l-de">Coiffeuse</span><span class="l-en">Hairstylist</span><span class="l-ru">Парикмахер-стилист</span></p><div class="plates"><b>DE</b><b>RU</b></div></article><article class="pm" data-l="de ru uk"><div class="pm-img"><img src="img/t_13.jpg" alt="Alla" data-alt="Alla|Alla|Алла" loading="lazy"></div>
+<h3><span class="l-de">Alla</span><span class="l-en">Alla</span><span class="l-ru">Алла</span></h3><p><span class="l-de">Coiffeuse</span><span class="l-en">Hairstylist</span><span class="l-ru">Парикмахер-стилист</span></p><div class="plates"><b>DE</b><b>RU</b><b>UA</b></div></article><article class="pm" data-l="de en it"><div class="pm-img"><img src="img/t_14.jpg" alt="Joe" data-alt="Joe|Joe|Джо" loading="lazy"></div>
+<h3><span class="l-de">Joe</span><span class="l-en">Joe</span><span class="l-ru">Джо</span></h3><p><span class="l-de">Coiffeur</span><span class="l-en">Hairstylist</span><span class="l-ru">Парикмахер-стилист</span></p><div class="plates"><b>DE</b><b>EN</b><b>IT</b></div></article><article class="pm" data-l="ru uk"><div class="pm-img"><img src="img/t_10.jpg" alt="Svetlana" data-alt="Svetlana|Svetlana|Светлана" loading="lazy"></div>
+<h3><span class="l-de">Svetlana</span><span class="l-en">Svetlana</span><span class="l-ru">Светлана</span></h3><p><span class="l-de">Massage</span><span class="l-en">Massage</span><span class="l-ru">Массаж</span></p><div class="plates"><b>RU</b><b>UA</b></div></article><article class="pm" data-l="de en ru pt es"><div class="pm-img"><img src="img/t_07.jpg" alt="Oxana" data-alt="Oxana|Oxana|Оксана" loading="lazy"></div>
+<h3><span class="l-de">Oxana</span><span class="l-en">Oxana</span><span class="l-ru">Оксана</span></h3><p><span class="l-de">Maniküre, Pediküre, Haarentfernung</span><span class="l-en">Manicure, pedicure, hair removal</span><span class="l-ru">Маникюр, педикюр, эпиляция</span></p><div class="plates"><b>DE</b><b>EN</b><b>RU</b><b>PT</b><b>ES</b></div></article><article class="pm" data-l="it en ru uk"><div class="pm-img"><img src="img/t_11.jpg" alt="Victoria" data-alt="Victoria|Victoria|Виктория" loading="lazy"></div>
+<h3><span class="l-de">Victoria</span><span class="l-en">Victoria</span><span class="l-ru">Виктория</span></h3><p><span class="l-de">Maniküre, Pediküre, Nageldesign</span><span class="l-en">Manicure, pedicure, nail design</span><span class="l-ru">Маникюр, педикюр, дизайн</span></p><div class="plates"><b>IT</b><b>EN</b><b>RU</b><b>UA</b></div></article><article class="pm" data-l="en ru uk"><div class="pm-img"><img src="img/t_12.jpg" alt="Xenia" data-alt="Xenia|Xenia|Ксения" loading="lazy"></div>
+<h3><span class="l-de">Xenia</span><span class="l-en">Xenia</span><span class="l-ru">Ксения</span></h3><p><span class="l-de">Maniküre, Pediküre, Nageldesign</span><span class="l-en">Manicure, pedicure, nail design</span><span class="l-ru">Маникюр, педикюр, дизайн</span></p><div class="plates"><b>EN</b><b>RU</b><b>UA</b></div></article><article class="pm" data-l="de ru uk"><div class="pm-img"><img src="img/t_04.jpg" alt="Julia" data-alt="Julia|Julia|Юлия" loading="lazy"></div>
+<h3><span class="l-de">Julia</span><span class="l-en">Julia</span><span class="l-ru">Юлия</span></h3><p><span class="l-de">Maniküre, Pediküre, Nageldesign</span><span class="l-en">Manicure, pedicure, nail design</span><span class="l-ru">Маникюр, педикюр, дизайн</span></p><div class="plates"><b>DE</b><b>RU</b><b>UA</b></div></article><article class="pm" data-l="ru uk"><div class="pm-img"><img src="img/t_00.jpg" alt="Anastasia" data-alt="Anastasia|Anastasia|Анастасия" loading="lazy"></div>
+<h3><span class="l-de">Anastasia</span><span class="l-en">Anastasia</span><span class="l-ru">Анастасия</span></h3><p><span class="l-de">Maniküre, Pediküre, Nageldesign</span><span class="l-en">Manicure, pedicure, nail design</span><span class="l-ru">Маникюр, педикюр, дизайн</span></p><div class="plates"><b>RU</b><b>UA</b></div></article><article class="pm" data-l="de en ru uk"><div class="pm-img"><img src="img/t_06.jpg" alt="Mariia" data-alt="Mariia|Mariia|Мария" loading="lazy"></div>
+<h3><span class="l-de">Mariia</span><span class="l-en">Mariia</span><span class="l-ru">Мария</span></h3><p><span class="l-de">Rezeption</span><span class="l-en">Reception</span><span class="l-ru">Администратор</span></p><div class="plates"><b>DE</b><b>EN</b><b>RU</b><b>UA</b></div></article><article class="pm" data-l="de en ru uk"><div class="pm-img"><img src="img/t_09.jpg" alt="Rita" data-alt="Rita|Rita|Рита" loading="lazy"></div>
+<h3><span class="l-de">Rita</span><span class="l-en">Rita</span><span class="l-ru">Рита</span></h3><p><span class="l-de">Rezeption</span><span class="l-en">Reception</span><span class="l-ru">Администратор</span></p><div class="plates"><b>DE</b><b>EN</b><b>RU</b><b>UA</b></div></article><article class="pm" data-l="de en ru"><div class="pm-img"><img src="img/t_15.jpg" alt="Tatiana" data-alt="Tatiana|Tatiana|Татьяна" loading="lazy"></div>
+<h3><span class="l-de">Tatiana</span><span class="l-en">Tatiana</span><span class="l-ru">Татьяна</span></h3><p><span class="l-de">Rezeption</span><span class="l-en">Reception</span><span class="l-ru">Администратор</span></p><div class="plates"><b>DE</b><b>EN</b><b>RU</b></div></article><a class="pm pm-cta" href="https://beauty-angel-gmbh.online.klara.ch/?lang=de" target="_blank" rel="noopener"><div class="pm-cta-in"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><h3><span class="l-de">Ihre Wunschfachperson</span><span class="l-en">Your preferred specialist</span><span class="l-ru">Ваш мастер</span></h3><p><span class="l-de">wählen Sie direkt bei der Online-Buchung</span><span class="l-en">You can choose your preferred specialist when you book online.</span><span class="l-ru">выбирается прямо при онлайн-записи</span></p><span class="btn btn-br btn-s"><span class="l-de">Online-Termin</span><span class="l-en">Book online</span><span class="l-ru">Записаться</span></span></div></a></div>
+  <div class="bts"><img src="img/t_01.jpg" alt="Diana" data-alt="Diana|Diana|Диана" loading="lazy"><p><b><span class="l-de">Diana</span><span class="l-en">Diana</span><span class="l-ru">Диана</span></b> <span class="l-de">kümmert sich um unser Instagram und Social Media.</span><span class="l-en">looks after our Instagram and social media.</span><span class="l-ru">ведёт наш Instagram и соцсети.</span></p></div>
 </section>
 <section class="band">
   <div class="wrap band-in">
     <h2><span class="l-de">Ihr Termin bei uns</span><span class="l-en">Your appointment with us</span><span class="l-ru">Запишитесь к нам</span></h2>
-    <p><span class="l-de">Online buchen und Ihre Wunsch-Spezialistin direkt auswählen. Oder kurz anrufen, wir finden den passenden Termin.</span><span class="l-en">Book online and choose your specialist right away. Or give us a quick call and we will find a time.</span><span class="l-ru">Запишитесь онлайн и сразу выберите мастера. Или позвоните, и мы подберём удобное время.</span></p>
+    <p><span class="l-de">Online buchen und Ihre Wunschfachperson direkt auswählen. Oder kurz anrufen, wir finden den passenden Termin.</span><span class="l-en">Book online and choose your specialist right away. Or give us a quick call and we will find a time.</span><span class="l-ru">Запишитесь онлайн и сразу выберите мастера. Или позвоните, и мы подберём удобное время.</span></p>
     <div class="band-b">
       <a class="btn btn-br" href="https://beauty-angel-gmbh.online.klara.ch/?lang=de" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span class="l-de">Online-Termin</span><span class="l-en">Book online</span><span class="l-ru">Записаться онлайн</span></a>
       <a class="btn btn-lo" href="tel:+41417664455"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5l3 .5 1.2 4-2 1.5a12 12 0 0 0 5.8 5.8l1.5-2 4 1.2.5 3a2 2 0 0 1-2 2A17 17 0 0 1 4.5 5.5a2 2 0 0 1 2-2z"/></svg>041 766 44 55</a>
@@ -650,10 +740,12 @@ body.dk main,body.dk .ft{position:relative;z-index:1}
   <div class="wrap ft-in">
     <div class="brand brand-f"><span class="b1">BEAUTY<i>y</i>ANGEL</span><span class="b2">EMBASSY OF BEAUTY</span></div>
     <p>Beauty Angel GmbH, Gotthardstrasse 28, 6300 Zug</p>
-    <p><a href="tel:+41417664455">041 766 44 55</a> <span class="sep"></span> <a href="mailto:welcome@beautyangel.ch">welcome@beautyangel.ch</a> <span class="sep"></span> <a href="https://www.instagram.com/beautyangelzug/" target="_blank" rel="noopener">Instagram @beautyangelzug</a></p>
+    <p class="ft-l"><a href="tel:+41417664455">041 766 44 55</a> <span class="sep"></span> <a href="mailto:welcome@beautyangel.ch">welcome@beautyangel.ch</a> <span class="sep"></span> <a href="https://www.instagram.com/beautyangelzug/" target="_blank" rel="noopener">Instagram @beautyangelzug</a></p>
+    <p class="ft-zo"><span class="l-de">Zertifiziertes ZO-Zentrum</span><span class="l-en">Certified ZO centre</span><span class="l-ru">Сертифицированный центр ZO</span> <span class="sep"></span> <a href="index.html#impressum" data-p><span class="l-de">Impressum &amp; Datenschutz</span><span class="l-en">Legal notice &amp; privacy</span><span class="l-ru">Выходные данные и конфиденциальность</span></a></p>
     <p class="ft-s">© <span id="yr">2026</span> Beauty Angel GmbH. <span class="l-de">Entwurf: Julia &amp; Robin Mirku</span><span class="l-en">Draft: Julia &amp; Robin Mirku</span><span class="l-ru">Проект: Julia &amp; Robin Mirku</span></p>
   </div>
 </footer>
+<div class="mbar"><a class="btn" href="https://beauty-angel-gmbh.online.klara.ch/?lang=de" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span class="l-de">Online-Termin</span><span class="l-en">Book online</span><span class="l-ru">Записаться</span></a><a class="btn btn-o" href="https://wa.me/41783394557" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.2-3.9A8 8 0 1 1 8 19l-4 1z"/><path d="M9 8.6c.3 2.4 2.2 4.6 4.8 5.6l1.3-1.3 2 .9-.4 1.6c-3.8.4-8.3-3.6-8.6-7.6l1.6-.5.9 2z" class="f"/></svg>WhatsApp</a></div>
 <script>(function(){
 var root=document.documentElement,L='de';
 var Q=new URLSearchParams(location.search).get('lang');
@@ -664,8 +756,17 @@ function links(){document.querySelectorAll('a[data-p]').forEach(function(a){
   if(L==='de')qs.delete('lang');else qs.set('lang',L);
   var s=qs.toString();a.setAttribute('href',base+(s?'?'+s:'')+hash);
 })}
+
+function i18n(l){var k={de:0,en:1,ru:2}[l];
+  document.querySelectorAll('[data-alt]').forEach(function(e){e.alt=e.dataset.alt.split('|')[k]});
+  document.querySelectorAll('[data-aria]').forEach(function(e){e.setAttribute('aria-label',e.dataset.aria.split('|')[k])});
+  var tl=root.dataset.title;if(tl)document.title=tl.split('|')[k];
+  var md=document.querySelector('meta[data-desc]');if(md)md.content=md.dataset.desc.split('|')[k];
+  document.querySelectorAll('a[href*="klara.ch"]').forEach(function(a){a.href=a.href.replace(/lang=(de|en|ru)/,'lang='+l)});
+}
 function setLang(l,push){
   L=l;root.setAttribute('data-l',l);root.lang=l;
+  i18n(l);
   document.querySelectorAll('.lang button').forEach(function(b){var on=b.dataset.set===l;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)});
   if(push){var u=new URL(location.href);if(l==='de')u.searchParams.delete('lang');else u.searchParams.set('lang',l);history.replaceState(null,'',u)}
   links();
