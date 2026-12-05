@@ -733,6 +733,11 @@ body,html body.dk{background-color:var(--bg);background-image:
   background-size:auto,auto,auto,auto,auto,640px 640px;background-repeat:no-repeat,no-repeat,no-repeat,no-repeat,no-repeat,repeat;
   background-blend-mode:normal,normal,normal,normal,normal,luminosity}
 
+/* v12: Foto löst sich direkt in Faktur 1 auf, kein Streifen unter dem Teppich */
+.hero-scene::after{display:none}
+.hero-scene{-webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,.03) 0%,rgba(0,0,0,.07) 30%,rgba(0,0,0,.4) 46%,#000 62%),linear-gradient(180deg,#000 64%,transparent 94%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,rgba(0,0,0,.03) 0%,rgba(0,0,0,.07) 30%,rgba(0,0,0,.4) 46%,#000 62%),linear-gradient(180deg,#000 64%,transparent 94%);mask-composite:intersect}
+@media (max-width:1020px){.hero-scene{-webkit-mask-image:linear-gradient(180deg,#000 56%,transparent 94%);mask-image:linear-gradient(180deg,#000 56%,transparent 94%)}}
+
 /* hallmark · beauty-angel subpages · direction: evening salon, olive velvet + brass · 05.12.2026 */
 body.dk{
   --dk:#1E251D; --dk2:#263025; --dk3:#2E3A2C;
