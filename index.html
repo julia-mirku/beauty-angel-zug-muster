@@ -716,6 +716,9 @@ body,html body.dk{background-image:
 }
 @media (max-width:1020px){.hero-scene{order:-1}}
 @media (max-width:1020px){.hero-scene{margin-bottom:4px}.hero-t{padding-top:0}}
+/* v10b: Karten unter den Buttons gleich breit, Name von Dr. Davis in einer Zeile */
+@media (min-width:1021px){.facts{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.facts .f-dr{white-space:nowrap;font-size:12.5px}
 </style>
 </head>
 <body>
@@ -756,7 +759,7 @@ body,html body.dk{background-image:
     <p class="trust"><a href="https://www.google.com/maps/search/?api=1&query=Beauty+Angel+Gotthardstrasse+28+Zug" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="f" d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.8z"/></svg><span class="l-de">85 Fünf-Sterne-Bewertungen auf Google</span><span class="l-en">85 five-star reviews on Google</span><span class="l-ru">85 отзывов на 5 звёзд в Google</span></a><span><span class="l-de">seit 2007</span><span class="l-en">since 2007</span><span class="l-ru">с 2007 года</span></span></p>
     <ul class="facts">
       <li><b><span class="l-de">2 Gehminuten</span><span class="l-en">2 minutes’ walk</span><span class="l-ru">2 минуты пешком</span></b><span><span class="l-de">vom Bahnhof Zug</span><span class="l-en">from Zug station</span><span class="l-ru">от вокзала Цуга</span></span></li>
-      <li><b><span class="l-de">Ärztliche Leitung</span><span class="l-en">Medical director</span><span class="l-ru">Медицинский руководитель</span></b><span>Dr. med. Clarence P. Davis</span></li>
+      <li><b><span class="l-de">Ärztliche Leitung</span><span class="l-en">Medical director</span><span class="l-ru">Медицинский руководитель</span></b><span class="f-dr">Dr.&nbsp;med. Clarence&nbsp;P.&nbsp;Davis</span></li>
       <li><b class="today-b" id="heroToday"><span class="l-de">Mo–Fr 09–20</span><span class="l-en">Mon–Fri 09–20</span><span class="l-ru">Пн–Пт 09–20</span></b><span id="heroToday2"><span class="l-de">Sa 09–16</span><span class="l-en">Sat 09–16</span><span class="l-ru">Сб 09–16</span></span></li>
     </ul>
   </div>
