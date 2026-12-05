@@ -721,6 +721,17 @@ body,html body.dk{background-image:
 .facts .f-dr{white-space:nowrap;font-size:12.5px}
 /* v10c: bei keinem Foto den Kopf abschneiden – kleine Quadrate/Avatare oben ausrichten */
 .igcard-g img,.avs img,.bts img{object-position:50% 0}
+/* v11 (Julia 06.12): dieselbe Putz-Fakturа wie My Beauty Home (img/bg_putz.webp, gleiche Schichtung: Wolken oben, Putz unten, 640px).
+   Ton an Beauty Angel angepasst: luminosity über unserem Perlton. Vorherige Leinen-Faktur: url(img/linen_soft.webp) – siehe v10d */
+body,html body.dk{background-color:var(--bg);background-image:
+  radial-gradient(1100px 700px at -5% 6%,rgba(226,232,219,.95),transparent 70%),
+  radial-gradient(900px 800px at 105% 24%,rgba(240,226,222,.85),transparent 70%),
+  radial-gradient(1000px 800px at -5% 47%,rgba(228,233,222,.85),transparent 70%),
+  radial-gradient(900px 800px at 105% 68%,rgba(240,226,222,.85),transparent 70%),
+  radial-gradient(1000px 700px at -5% 92%,rgba(228,233,222,.85),transparent 70%),
+  url(img/bg_putz.webp);
+  background-size:auto,auto,auto,auto,auto,640px 640px;background-repeat:no-repeat,no-repeat,no-repeat,no-repeat,no-repeat,repeat;
+  background-blend-mode:normal,normal,normal,normal,normal,luminosity}
 
 /* hallmark · beauty-angel subpages · direction: evening salon, olive velvet + brass · 05.12.2026 */
 body.dk{
