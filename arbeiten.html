@@ -481,7 +481,8 @@ body.dk main,body.dk .ft{position:relative;z-index:1}
 .pm:hover .pm-img img{transform:scale(1.03)}
 .pm h3{font-size:28px;font-weight:500;line-height:1.1}
 .pm p{font-size:14px;color:var(--iv-m);line-height:1.45;margin-top:4px;min-height:2.9em}
-.pm.dim{opacity:.22}
+.pm.dim>*{opacity:.22}
+.pm>*{transition:opacity .35s var(--ease)}
 .pm-cta{aspect-ratio:3/4;align-self:start;width:100%;border-radius:6px;background:var(--dk2);border:1px solid rgba(201,169,106,.35);display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;transition:border-color .25s}
 .pm-cta:hover{border-color:var(--br)}
 .pm-cta-in{display:flex;flex-direction:column;align-items:center;gap:12px}
@@ -567,6 +568,17 @@ body.dk main,body.dk .ft{position:relative;z-index:1}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 .ph-sec.ph-sec-w{padding-top:8px}
+/* v3.1 ideas file 05.12: #5 heading line reveal, #9 photos settle on scroll (CSS view timeline, no scroll hijack) */
+@media (prefers-reduced-motion:no-preference){
+  .ph-hero h1 em{animation:rise .8s var(--ease) .25s both}
+  @supports (animation-timeline:view()){
+    .pm,.wf{animation:none}
+    .pm,.wf{animation:inview linear both;animation-timeline:view();animation-range:entry 0% entry 70%}
+    .pm-img img,.wf-img img{animation:settle linear both;animation-timeline:view();animation-range:entry 0% cover 45%}
+  }
+}
+@keyframes inview{from{opacity:0;translate:0 28px}to{opacity:1;translate:0 0}}
+@keyframes settle{from{scale:1.14}to{scale:1}}
 </style>
 </head>
 <body class="dk dk-arbeiten">
