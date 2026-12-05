@@ -406,7 +406,8 @@ html[data-l="de"] .mapsvg .l-en,html[data-l="de"] .mapsvg .l-ru,html[data-l="en"
 .trust{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:-6px 0 22px;font-size:14px;color:var(--mut)}
 .trust a{display:inline-flex;align-items:center;gap:6px;color:var(--sage-dd);font-weight:500}
 .trust svg{width:16px;height:16px;fill:var(--gold);stroke:none}
-.trust span::before{content:"·";margin-right:14px;color:var(--gold)}
+.trust>span::before{content:"·";margin-right:14px;color:var(--gold)}
+@media(max-width:760px){.trust>span::before{display:none}}
 .also span{color:inherit;font-weight:inherit;margin:0}
 .also>span:first-child{color:var(--gold-d);font-weight:600;margin-right:6px}
 .dv-b h3{min-height:2.3em;display:flex;align-items:flex-end}
