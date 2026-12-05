@@ -510,6 +510,49 @@ mark{background:#E3E8DA}
 .map-cr,.m-scale text,.m-credit{color:#83877F;fill:#83877F}
 .m-scale path{stroke:#83877F}
 .tm-cta{background:var(--card)}
+/* v6 (05.12): alles reagiert beim Darüberfahren / Antippen; Karte öffnet Google Maps; weiche Übergänge */
+.map-link{position:absolute;inset:0;display:block;cursor:pointer}
+.mapsvg{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.m-pin{transition:filter .3s}
+.vrow,.hours td,.pnotes li,.pr ol.psteps li,.br,.mc,.wk,.zb,.zi,.facts li,.rc,.xc,.tm,.dv,.now,.gift,.trust a,.also,.pt,.lang button,.ft a,.ft-l a,.more,.pd,.tm-l b,.legal summary{transition:background-color .25s,color .25s,transform .3s,box-shadow .3s,border-color .25s}
+.vrow{margin:0 -10px;padding:6px 10px;border-radius:12px}
+.vrow svg{transition:transform .3s,color .25s}
+.pnotes li{border-radius:8px;padding:2px 6px;margin-left:-6px}
+.pr ol.psteps li{border-radius:6px;padding:1px 4px}
+.also{border-radius:10px}
+.legal summary{cursor:pointer;border-radius:8px}
+@media (hover:hover){
+  .map-link:hover .mapsvg{transform:scale(1.025)}
+  .map-link:hover .m-pin{filter:drop-shadow(0 6px 6px rgba(43,48,41,.35))}
+  .vrow:hover{background:var(--sage-l)}
+  .vrow:hover svg{transform:scale(1.12);color:var(--sage-dd)}
+  .hours tr:hover td{background:var(--sage-l);color:var(--sage-dd)}
+  .hours tr:hover td:first-child{border-radius:10px 0 0 10px}.hours tr:hover td:last-child{border-radius:0 10px 10px 0}
+  .hours tr:hover td,.hours tr:hover+tr td{border-top-color:transparent}
+  .pnotes li:hover{background:var(--sage-l);color:var(--ink)}
+  .pr ol.psteps li:hover{background:var(--card);color:var(--ink)}
+  .br:hover{transform:translateY(-4px);box-shadow:0 18px 36px -24px rgba(43,48,41,.45)}
+  .mc:hover{transform:translateY(-4px)}
+  .wk:hover{transform:translateY(-4px)}
+  .facts li:hover,.xc:hover,.rc:hover,.tm:hover{box-shadow:0 18px 36px -24px rgba(43,48,41,.45)}
+  .now:hover{background:#DFE6D7}
+  .trust a:hover{color:var(--sage-d)}
+  .also:hover{color:var(--ink)}
+  .tm-l b:hover{background:var(--sage-d);color:#fff}
+  .pd:hover{color:var(--sage-dd)}
+  .legal summary:hover{color:var(--sage-dd)}
+  .ft a:hover,.ft-l a:hover{color:var(--sage-dd)}
+}
+/* Telefon: dieselbe Reaktion beim Antippen */
+.map-link:active .mapsvg{transform:scale(1.02)}
+.vrow:active,.pnotes li:active{background:var(--sage-l)}
+.hours tr:active td{background:var(--sage-l)}
+.br:active,.mc:active,.wk:active,.xc:active,.rc:active,.tm:active,.dv:active,.facts li:active,.zb:active{transform:translateY(-2px) scale(.99)}
+.pr:active,.zi:active{background:var(--sage-l)}
+.btn:active,.pt:active,.lc:active,.ig:active{transform:scale(.97)}
+/* weiche Übergänge zwischen hellen Blöcken derselben Palette, ohne Kante */
+.sec#geraete,.sec#team{background:linear-gradient(180deg,var(--bg) 0,#ECEFE6 120px,#ECEFE6 calc(100% - 120px),var(--bg) 100%)}
+.tm{transition:opacity .35s,transform .35s,filter .35s,box-shadow .35s}
 
 /* hallmark · beauty-angel subpages · direction: evening salon, olive velvet + brass · 05.12.2026 */
 body.dk{
@@ -737,6 +780,21 @@ body.dk::before{display:none}
 .lb-p{border-bottom-color:rgba(78,94,71,.4)}
 .dk .btn-lo,.dk .mbar .btn-o{color:var(--iv)}
 .dk .btn-lo:hover{color:var(--iv)}
+/* v6 (05.12): Hover / Antippen auf den Unterseiten */
+.pm,.wf,.plates b,.bts,.pm-cta{transition:transform .35s var(--ease),box-shadow .35s,background-color .25s,color .25s}
+.bts{border-radius:14px;padding:8px 12px;margin-left:-12px}
+@media (hover:hover){
+  .pm:hover,.wf:hover{transform:translateY(-4px)}
+  .pm:hover h3,.wf:hover .wf-c b{color:#4E5E47}
+  .plates b:hover{background:#4E5E47;color:#F4F3EE}
+  .bts:hover{background:#ECEFE6}
+  .pm-cta:hover{background:#E6EBE0}
+  .pm.dim:hover{transform:none}
+}
+.pm:active,.wf:active{transform:translateY(-2px) scale(.99)}
+.bts:active{background:#ECEFE6}
+.pm{transition:opacity .35s var(--ease),transform .35s var(--ease)}
+.pm h3,.wf-c b{transition:color .25s}
 </style>
 </head>
 <body class="dk dk-team">
