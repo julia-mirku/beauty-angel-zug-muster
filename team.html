@@ -9,10 +9,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;0,700;1,500&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
 <style>:root{
-  --bg:#F5F2EA; --card:#FBFAF6; --line:#E4E0D3;
-  --sage:#A3B18A; --sage-d:#66785D; --sage-dd:#4E5E47; --sage-l:#E7EBDD;
-  --gold:#B39257; --gold-d:#8C6F3C; --gold-l:#EFE5D0;
-  --ink:#2F352C; --mut:#6A6E62;
+  --bg:#F4F3EE; --card:#FCFCFA; --line:#E1E3DC;
+  --sage:#A3B18A; --sage-d:#66785D; --sage-dd:#4E5E47; --sage-l:#E6EBE0;
+  --gold:#A39C90; --gold-d:#7E776C; --gold-l:#E6E4DE;
+  --ink:#2B3029; --mut:#676C65;
   --r:18px; --sh:0 1px 2px rgba(47,53,44,.05),0 10px 30px -18px rgba(47,53,44,.25);
   --serif:'Cormorant',Georgia,serif; --sans:'Onest',system-ui,sans-serif;
 }
@@ -474,6 +474,43 @@ html[data-l="de"] .mapsvg .l-en,html[data-l="de"] .mapsvg .l-ru,html[data-l="en"
 @media (min-width:761px){#rvMore{display:none}}
 .who b>span{font:inherit;color:inherit;letter-spacing:inherit;text-transform:inherit;opacity:1}
 
+/* v5 Farbe (05.12): ein ruhiger kühler Ton – Salbei, Perle, Silber; kein Creme, kein Gold */
+.draft{color:#F4F3EE}
+.hd{background:rgba(244,243,238,.92)}
+.hero .lead{color:#464B44}
+.btn-g{background:var(--sage-dd);border-color:var(--sage-dd)}
+.btn-g:hover{background:#3F4C39;border-color:#3F4C39}
+.zb.on .zn{background:var(--sage-d);border-color:var(--sage-d)}
+.lc.on,.tm-l b.hit{background:var(--sage-d);border-color:var(--sage-d)}
+.lc:hover{border-color:var(--sage-d)}
+mark{background:#E3E8DA}
+.st,.trust svg{color:var(--gold-d);fill:var(--gold-d)}
+.hero-img figcaption,.zp-img figcaption,.mc figcaption,.wk>span,.map-cr{background:rgba(252,252,250,.92)}
+.mbar{background:rgba(252,252,250,.96)}
+.gift-card{color:#F4F3EE}
+.gift-card::after{border-color:rgba(244,243,238,.45)}
+.gift-card .g1{color:#F4F3EE}
+.sec#geraete,.sec#team{background:#ECEFE6}
+.tm-img{background:#F7F8F4;padding:10px 10px 0}
+.tm-img img{border-radius:10px}
+.map{background:#ECEDE8}
+.m-land{fill:#ECEDE8}
+.m-bld path{fill:#DFE2DB;stroke:#D2D6CE}
+.m-foot path{stroke:#DCDFD8}
+.m-case path{stroke:#D0D4CB}
+.m-fill path{stroke:#FAFAF8}
+.m-rail path{stroke:#ABAEA6}
+.m-home{fill:#B4B8AF;stroke:var(--sage-dd)}
+.mapsvg .st{fill:#83877F;stroke:#F1F2ED}
+.m-note,.m-note2{stroke:#F1F2ED}
+.m-pin path{fill:var(--sage-d)}
+.m-pulse circle{fill:var(--sage-d)}
+.m-tag rect{fill:#FCFCFA;stroke:#D9DDD3}
+.m-north circle{fill:#FCFCFA}
+.map-cr,.m-scale text,.m-credit{color:#83877F;fill:#83877F}
+.m-scale path{stroke:#83877F}
+.tm-cta{background:var(--card)}
+
 /* hallmark · beauty-angel subpages · direction: evening salon, olive velvet + brass · 05.12.2026 */
 body.dk{
   --dk:#1E251D; --dk2:#263025; --dk3:#2E3A2C;
@@ -670,6 +707,36 @@ body.dk main,body.dk .ft{position:relative;z-index:1}
 }
 @media (max-width:760px){.dk .menu-open .nav .lang-m,.menu-open .nav .lang-m{display:flex}}
 .l3-t .who>b>span{font:inherit;color:inherit;letter-spacing:inherit;text-transform:inherit}
+
+/* v5 Farbe (05.12): Unterseiten hell, derselbe Ton wie die Startseite – Perle, Salbei, Silber */
+body.dk{
+  --dk:#F4F3EE; --dk2:#ECEFE6; --dk3:#E6EBE0;
+  --iv:#2B3029; --iv-m:rgba(43,48,41,.70); --iv-q:rgba(43,48,41,.12);
+  --br:#4E5E47; --br-d:#5F7257;
+}
+body.dk::before{display:none}
+.dk .draft{background:var(--sage-dd);color:#F4F3EE}
+.dk .hd{background:rgba(244,243,238,.92)}
+.dk .brand .b1,.dk .brand .b1 i{color:#7E776C}
+.dk .ig:hover,.dk .lang button.on,.dk .lc.on,.plates b.hit{color:#F4F3EE}
+.dk .btn{color:#F4F3EE}
+.dk .btn:hover{background:#3F4C39;border-color:#3F4C39;color:#F4F3EE}
+.dk .btn-lo{border-color:rgba(43,48,41,.28)}
+.dk h1 em,.dk h2 em{color:#5F7257}
+.ph-lead{color:var(--iv-m)}
+.plates b{border-color:rgba(78,94,71,.35);color:#4E5E47}
+.pm-img{background:#ECEFE6;padding:10px 10px 0;border-radius:10px}
+.pm-img img{border-radius:6px}
+.l3-img{background:#ECEFE6;padding:10px;border-radius:10px}
+.l3-img img{border-radius:6px}
+.pm-cta{border-color:rgba(78,94,71,.25)}
+.dk .mbar{background:rgba(252,252,250,.96)}
+.dk .mbar .btn{color:#F4F3EE}
+.lb{color:#2B3029}
+.lb::backdrop{background:rgba(244,243,238,.97)}
+.lb-p{border-bottom-color:rgba(78,94,71,.4)}
+.dk .btn-lo,.dk .mbar .btn-o{color:var(--iv)}
+.dk .btn-lo:hover{color:var(--iv)}
 </style>
 </head>
 <body class="dk dk-team">
@@ -695,10 +762,10 @@ body.dk main,body.dk .ft{position:relative;z-index:1}
 <section class="lead3 wrap">
   <figure class="l3-img"><img src="img/elena_davis.jpg" alt="Elena Triner und Dr. med. Clarence P. Davis" data-alt="Elena Triner und Dr. med. Clarence P. Davis|Elena Triner and Dr. med. Clarence P. Davis|Елена Тринер и доктор Кларенс П. Дэвис"></figure>
   <div class="l3-t">
-    <blockquote><span class="l-de">«Tauchen Sie ein in eine Oase der Harmonie und des Wohlbefindens. Ich freue mich auf Sie!»</span><span class="l-en">“Step into an oasis of harmony and well-being. I look forward to welcoming you!”</span><span class="l-ru">«Окунитесь в атмосферу гармонии и спокойствия. Жду вас!»</span></blockquote>
+    <blockquote><span class="l-de">«Tauchen Sie ein in eine Oase der Harmonie und des Wohlbefindens.<br>Ich freue mich auf Sie!»</span><span class="l-en">“Step into an oasis of harmony and well-being.<br>I look forward to welcoming you!”</span><span class="l-ru">«Окунитесь в атмосферу гармонии и спокойствия.<br>Жду вас!»</span></blockquote>
     <div class="who"><b><span class="l-de">Elena Triner</span><span class="l-en">Elena Triner</span><span class="l-ru">Елена Тринер</span></b><span><span class="l-de">Gründerin und Geschäftsführerin, zertifiziert für Laser &amp; HIFU (V‑NISSG)</span><span class="l-en">Founder and managing director, certified for laser &amp; HIFU (V‑NISSG)</span><span class="l-ru">Основательница и руководитель, сертификат на лазер и HIFU (V‑NISSG)</span></span><div class="plates"><b>DE</b><b>EN</b><b>RU</b></div></div>
     <div class="who"><b><span class="l-de">Dr. med. Clarence P. Davis</span><span class="l-en">Dr. med. Clarence P. Davis</span><span class="l-ru">Доктор Кларенс П. Дэвис</span></b><span><span class="l-de">Ärztlicher Leiter seit 2020: ästhetische Medizin und Lasertherapie · Berufsausübungsbewilligung Kanton Zug</span><span class="l-en">Medical director since 2020: aesthetic medicine and laser therapy · licensed to practise by the Canton of Zug</span><span class="l-ru">Медицинский руководитель с 2020 года: эстетическая медицина и лазер · разрешение на практику от кантона Цуг</span></span><div class="plates"><b>DE</b><b>EN</b><b>PT</b></div></div>
-    <p class="hist"><span class="l-de">2007 sind wir an der Baarerstrasse mit Maniküre, Pediküre und Epilation gestartet; zwei Jahre später kamen Coiffeur, Make-up und Kosmetik dazu. Heute bieten wir alles von Kopf bis Fuss an einem Ort.</span><span class="l-en">It all began in 2007 on Baarerstrasse with manicures, pedicures and hair removal. Two years later, hairdressing, make-up and facials followed. Today: everything from head to toe in one place.</span><span class="l-ru">Начали в 2007 году на Baarerstrasse с маникюра, педикюра и эпиляции, через два года добавились парикмахерская, макияж и косметология. Сегодня — всё с головы до ног в одном месте.</span></p>
+    <p class="hist"><span class="l-de">2007 sind wir an der Baarerstrasse mit Maniküre, Pediküre und Epilation gestartet; zwei Jahre später kamen Coiffeur, Make-up und Kosmetik dazu.<br>Heute bieten wir alles von Kopf bis Fuss an einem Ort.</span><span class="l-en">It all began in 2007 on Baarerstrasse with manicures, pedicures and hair removal.<br>Two years later, hairdressing, make-up and facials followed.<br>Today: everything from head to toe in one place.</span><span class="l-ru">Начали в 2007 году на Baarerstrasse с маникюра, педикюра и эпиляции, через два года добавились парикмахерская, макияж и косметология.<br>Сегодня — всё с головы до ног в одном месте.</span></p>
   </div>
 </section>
 
