@@ -737,6 +737,15 @@ body,html body.dk{background-color:var(--bg);background-image:
 .hero-scene::after{display:none}
 .hero-scene{-webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,.03) 0%,rgba(0,0,0,.07) 30%,rgba(0,0,0,.4) 46%,#000 62%),linear-gradient(180deg,#000 64%,transparent 94%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,rgba(0,0,0,.03) 0%,rgba(0,0,0,.07) 30%,rgba(0,0,0,.4) 46%,#000 62%),linear-gradient(180deg,#000 64%,transparent 94%);mask-composite:intersect}
 @media (max-width:1020px){.hero-scene{-webkit-mask-image:linear-gradient(180deg,#000 56%,transparent 94%);mask-image:linear-gradient(180deg,#000 56%,transparent 94%)}}
+
+/* v13 (Julia 06.12): Faktur 1 etwas zurücknehmen — gleicher Putz, Kontrast 70 % (bg_putz_soft.webp), nicht halbiert */
+body,html body.dk{background-image:
+  radial-gradient(1100px 700px at -5% 6%,rgba(226,232,219,.95),transparent 70%),
+  radial-gradient(900px 800px at 105% 24%,rgba(240,226,222,.85),transparent 70%),
+  radial-gradient(1000px 800px at -5% 47%,rgba(228,233,222,.85),transparent 70%),
+  radial-gradient(900px 800px at 105% 68%,rgba(240,226,222,.85),transparent 70%),
+  radial-gradient(1000px 700px at -5% 92%,rgba(228,233,222,.85),transparent 70%),
+  url(img/bg_putz_soft.webp)}
 </style>
 </head>
 <body>
