@@ -749,6 +749,15 @@ body,html body.dk{background-image:
 
 /* v14 (Julia 06.12): Instagram-Fenster (.now) immer im Hover-Grün, kein Rosa */
 .now{background:#DFE6D7}
+
+/* v16 (Julia 06.12): zwei kurze Sätze im Titel = eine Zeile am Computer; Titel einheitlich etwas kleiner; Waisen vermeiden */
+@media (min-width:1021px){
+  h2{font-size:clamp(34px,3vw,43px)}
+  .sh{max-width:none}
+  #momente{padding-top:48px}
+}
+h2 em{display:inline}
+h2 em::before{content:" "}
 </style>
 </head>
 <body>
@@ -1173,6 +1182,9 @@ function imp(){if(location.hash==='#impressum'){var d=document.getElementById('i
 document.getElementById('yr').textContent=new Date().getFullYear();
 setLang(L,false);
 })();
+
+/* v16: kein einzelnes Wort allein in der letzten Zeile – die zwei letzten Wörter mit geschütztem Leerzeichen verbinden */
+(function(){var ok=/^(EM|B|I|STRONG|SPAN|A|BR|SMALL|SUP|SUB|ABBR|TIME)$/;document.querySelectorAll("h1,h2,h3,h4,p,li,td,th,b,small,span,a,em,blockquote,figcaption,label,.ph").forEach(function(el){for(var i=0;i<el.children.length;i++){if(!ok.test(el.children[i].tagName))return}if((el.textContent.trim().match(/\S+/g)||[]).length<3)return;var w=document.createTreeWalker(el,4),n,last=null;while(n=w.nextNode()){if(n.parentNode.closest("svg,script,style"))continue;if(n.data.trim())last=n}if(!last)return;var m=last.data.match(/^([\s\S]*[^\s ])[ \t\n]+([^\s ]+\s*)$/);if(m)last.data=m[1]+" "+m[2]})})();
 </script>
 </body>
 </html>
